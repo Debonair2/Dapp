@@ -1,6 +1,7 @@
 __pycache__
-.env
 .history
 .hypothesis/
 build/
 reports/
+config.bat
+node_modules
